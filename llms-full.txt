@@ -7326,3 +7326,98 @@ Primary sources for the requirements referred to above.
 - Payment and biometric modules for kiosks ↗
 
 - The procurement guide, from RFQ to acceptance ↗
+
+---
+
+# The EU Accessibility Act and What It Requires of a Self-Service Terminal
+
+URL: https://xinyuehongtech.com/news/eu-accessibility-act-kiosk-requirements/
+
+In one line: The European Accessibility Act (Directive (EU) 2019/882) covers self-service terminals as a product category and applies from 28 June 2025, which means a kiosk sold into the EU now needs more than one input mode, spoken or otherwise non-visual output, contrast that can be adjusted, and hearing-aid coupling — built in, documented, and declared by the manufacturer.
+
+## What the EAA actually covers
+
+The Act is a directive, not a standard. It sets the outcome a product must achieve, then relies on harmonised standards to describe one acceptable way of getting there. For self-service terminals, Annex I lists them explicitly among the products in scope, next to ticketing machines, check-in machines and payment terminals. That list is why this is not a software-only question: the terminal itself is the product being assessed.
+
+The date that matters is 28 June 2025. Products placed on the EU market after that date are expected to meet the requirements. A terminal delivered before it does not become non-compliant retroactively, but the moment a new build ships, the obligation attaches to that build.
+
+## The four requirements, and what each one does to the cabinet
+
+Annex I does not prescribe hardware. It prescribes that certain things must be possible, which leaves the engineering choice open — and that is where a kiosk project usually loses time.
+
+Annex I requirements translated into build decisions. The standard behind each is EN 301 549, which is the harmonised standard for ICT accessibility.
+
+ |  | Requirement | What it means on a terminal | What changes in the build
+
+ | More than one input mode | A user who cannot use a touchscreen must still complete the task | Physical keypad or function keys beside the display, reachable one-handed; tactile markings on the primary controls
+
+ | Non-visual information | The task must be completable without reading the screen | Screen-reader-compatible application, audio prompts, tactile or embossed labels, and a headphone socket where speech is used
+
+ | Perceivable output | Text and contrast must be adjustable, not fixed at one size | UI with text scaling and a high-contrast mode; a display bright enough for the contrast ratio to survive daylight
+
+ | Hearing-aid coupling | A user with a hearing aid must be able to hear the audio privately | Induction loop or a standard 3.5 mm audio out, with the volume control reachable without a tool
+
+## Who carries the obligation
+
+The duty sits with the economic operator, and the split is the part buyers get wrong:
+
+- Manufacturer — draws up the technical documentation, carries out the conformity assessment, signs the EU declaration of conformity and applies the CE marking.
+
+- Importer — verifies that the manufacturer has done it, and keeps the declaration and documentation available to market surveillance.
+
+- Distributor — does not change the product in a way that affects compliance, and passes on the documentation.
+
+A kiosk assembled from a compliant display and a compliant payment terminal is not automatically a compliant kiosk. The integration decides it: a touchscreen with no alternative input fails the first requirement even if every component inside it is certified.
+
+## Where it overlaps with the CRA and ADA
+
+Three regimes now touch the same cabinet, and they ask different questions. The Cyber Resilience Act asks whether the software can be patched and vulnerabilities reported. The EAA asks whether a person with a disability can complete the task. The ADA asks, in the United States, about reach range and approach space. None of them replaces another, and a project selling into both markets has to satisfy all three.
+
+The practical overlap is documentation. One technical file can hold the accessibility assessment, the security support period and the mechanical drawings, provided it is written before the build rather than assembled afterwards.
+
+## What to settle before the drawing
+
+- Which tasks the terminal performs — a payment-only terminal and a document-submission terminal have different accessibility surfaces.
+
+- Whether speech is offered — if it is, privacy in a public space has to be solved, usually with a handset or a headphone socket.
+
+- Where the physical controls go — on the faceplate, on a shelf, or on a separate console at accessible height.
+
+- Who signs the declaration — the entity placing the product on the EU market, not the software supplier.
+
+- Support period — an accessible interface that stops receiving updates is a compliance problem dressed as a technical one.
+
+## Accessibility questions
+
+Does the EAA apply to a kiosk sold to a company rather than a consumer?
+The Act applies to products and services placed on the EU market regardless of whether the buyer is a business or a consumer. A kiosk delivered to a hospital, a bank or an airport operator is in scope in the same way as one sold to a retail chain.
+
+Is there a transition period we can rely on?
+Products do not get a general extension beyond the June 2025 date. Member States may apply transitional periods for certain services, in some cases running to 2030, but a manufacturer cannot assume one exists for the product itself and should confirm the position in the destination country.
+
+Does an accessible build add much to the unit cost?
+The delta is usually in the interface, not the cabinet: a physical keypad, an audio module with a headphone socket, a loop driver where specified, and the UX work behind text scaling and contrast. On a new enclosure these are designed in; retrofitted to a finished cabinet they mean a new faceplate.
+
+Who signs the declaration of conformity for a kiosk we assemble from certified parts?
+The entity that places the assembled terminal on the EU market. Component certificates support the file but do not transfer the obligation, because integration is what determines whether the combined terminal meets the requirement. A buyer who imports under their own name carries it themselves.
+
+Does compliance with EN 301 549 guarantee compliance with the EAA?
+Applying a harmonised standard gives a presumption of conformity, which is the practical route most manufacturers take. It is a presumption rather than an absolute guarantee, and the technical file still has to show how the terminal meets each requirement for its specific task flow.
+
+## Standards and sources
+
+Primary sources for the requirements referred to above.
+
+- Directive (EU) 2019/882 on accessibility requirements (EUR-Lex) ↗
+
+- EN 301 549, accessibility requirements for ICT (ETSI) ↗
+
+## Where this leads
+
+- Compliance: which approval belongs to which party ↗
+
+- The Cyber Resilience Act: what a kiosk build has to report ↗
+
+- ADA reach range, IP65 and IK ratings ↗
+
+- OEM and ODM configuration ↗

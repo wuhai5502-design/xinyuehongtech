@@ -86,6 +86,7 @@
 
 ## Guides and articles
 
+- [The EU Accessibility Act and What It Requires of a Self-Service Terminal](https://xinyuehongtech.com/news/eu-accessibility-act-kiosk-requirements/): The European Accessibility Act covers self-service terminals from 28 June 2025: more than one input mode, non-visual output, adjustable contrast and hearing-aid coupling; the manufacturer signs the declaration.
 - [SABER Certification for Kiosk Imports into Saudi Arabia](https://xinyuehongtech.com/news/saber-certification-kiosk-guide/): Quick answer: How SABER works for a kiosk imported into Saudi Arabia: Product and Shipment certificates, who holds them, and the build-level changes that travel with conformity.
 - [How to Choose a QSR Self-Ordering Kiosk](https://xinyuehongtech.com/news/qsr-self-ordering-kiosk-guide/): Quick answer: Screen size, counter versus floor, payment bracket, kitchen printing and cleaning: how to specify a quick-service restaurant self-ordering kiosk.
 - [Choosing an 80 mm Thermal Printer for a Kiosk](https://xinyuehongtech.com/news/kiosk-thermal-printer-guide/): Quick answer: How to specify an 80 mm thermal printer for a self-service kiosk: paper width and stock, cutter rating, front or rear loading, and paper-low sensing.
