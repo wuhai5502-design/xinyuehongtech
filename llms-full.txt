@@ -7421,3 +7421,185 @@ Primary sources for the requirements referred to above.
 - ADA reach range, IP65 and IK ratings ↗
 
 - OEM and ODM configuration ↗
+
+---
+
+# Choosing a Self-Checkout Kiosk for a Retail Floor
+
+URL: https://xinyuehongtech.com/news/retail-self-checkout-kiosk-guide/
+
+Bottom line: A retail self-checkout lane is decided by three things before anyone chooses a screen: where the scanner sits relative to the basket, whether a bagging scale is fitted, and who overrides the transaction. Get those three right and the terminal is a cabinet; get one wrong and the lane becomes a supervised till with a screen on it.
+
+## The lane decides the build, not the screen
+
+Most retail projects start with the display and work backwards. That is the wrong order in a store, because the customer arrives with a basket and a trolley that both need somewhere to go. The lane has to hold the goods, the scan, the payment and the bagging in one swing of the arm, and the counter depth follows from that reach, not from the panel size.
+
+The practical test is a shopper with both hands full: unload, scan, pay, bag. If any of those steps needs a second movement — put the basket down, turn around, reach behind — the lane is too shallow or the components are in the wrong places.
+
+## Where the scanner sits
+
+A 2D imager reads a phone screen and a paper label, which is why it replaced the laser in retail. The placement question is not resolution, it is distance and angle: the scan window has to see a label through the glass without the overhead lighting landing on the same glass and washing out the image.
+
+The usual arrangement puts the scanner in the counter surface, angled toward the customer, so a label faces the window as the item crosses it. Where the lane is vertical — a wall-mounted or slim terminal — the window moves to the faceplate and the customer presents each item to it, which is slower and shows up immediately in the queue at peak.
+
+## The bagging area is a loss-prevention decision
+
+A self-checkout lane without weight sensing is an honesty box. Where the store wants to control shrink, a bagging scale compares the weight after each scan against the expected weight of the basket, and flags a mismatch for the attendant. That decision changes the cabinet: the bagging shelf becomes a load-bearing panel with a scale under it, not a bent steel tray.
+
+If the scale is not specified at the drawing stage, it cannot be added later without replacing the shelf and the wiring harness underneath it. This is the single most expensive late change in a retail kiosk.
+
+## Payment, override and the attendant
+
+Payment is a bracket, not a built-in reader, for the same reason as every other kiosk: the certified terminal stays with the acquirer. The lane-level decision is how the attendant intervenes — approve an age-restricted item, clear a weight error, void a line — because that determines whether the terminal needs a staff-facing screen or only a call button and a beacon.
+
+A call button with a light is cheaper and enough for a single lane. A pod of four lanes usually needs one attendant station with a screen for all of them, which is a different integration and should be quoted as one.
+
+## Three lane formats
+
+Format choices as they are normally specified. Footprint and module mix are confirmed per store, because aisle width often decides the format before merchandising does.
+
+ |  | Format | What it is | Where it works | What it costs you
+
+ | Slim counter lane | Terminal beside a conventional checkout counter, scanner in the surface | Stores refitting an existing till run without moving fixtures | Least disruption, but the lane still needs counter depth for bagging
+
+ | Free-standing lane | Self-contained cabinet with bagging shelf, payment bracket and beacon | New layouts, express areas, smaller format stores | More floor space and a base plate that has to be secured
+
+ | Pod of lanes | Two to four lanes sharing one attendant station | Supermarkets with peak-hour volume | Attendant software integration, but the lowest cost per lane
+
+## What to settle before the counter is built
+
+- Basket and trolley handling — where the goods rest while the customer scans, and whether a trolley can reach the lane.
+
+- Scale or no scale — if yes, the shelf becomes a scale plate and the attendant station needs the override.
+
+- Scanner position — in the surface or on the faceplate, and which way the label faces.
+
+- Attendant model — one screen per lane, or one station for the pod.
+
+- Age-restricted goods — whether the lane can handle them at all, or the customer is routed to a staffed till.
+
+- Bag type and holder — reusable bags and the holder that hangs them decide the shelf edge.
+
+## Retail checkout questions
+
+Can a self-checkout lane work without a bagging scale?
+A lane can run without weight sensing, and many small-format stores do, but it becomes an honesty system rather than a controlled one. Where shrink matters, the scale and the attendant override are specified at the drawing stage, because retrofitting means replacing the bagging shelf and its harness.
+
+Does the customer scan or does the lane scan?
+In most retail lanes the customer presents each item to a fixed scanner, which is slower than a handheld but survives public use. A handheld scanner on a coiled lead speeds up large baskets and is worth specifying where the format is a bulk shop rather than a basket shop.
+
+Which payment terminal arrangement is normal?
+A certified terminal on a bracket, approved by the acquirer for unattended or semi-attended use. The kiosk provides the cut-out, the power and the cable route; the terminal and its certification stay with the acquirer, which is also what keeps the approval valid when the lane is upgraded.
+
+How long does a customer take at a lane?
+A basket of ten items typically takes 90 seconds to two minutes including payment, so a lane serves roughly thirty customers an hour at best. Peak-hour planning should assume four lanes for every staffed till being replaced, not one for one, because the throughput per lane is lower.
+
+What about age-restricted products and security tags?
+Both need an attendant action: an approval prompt for restricted goods, and a deactivator pad where tags are used. If the lane cannot deactivate a tag, every tagged item triggers an alarm at the door, which is the fastest way to lose staff support for the project.
+
+## Where this leads
+
+- Retail terminals, by workflow ↗
+
+- The scanner window: angle, glass and light ↗
+
+- Self-payment kiosk configuration scope ↗
+
+- Windows vs. Android for retail lanes ↗
+
+---
+
+# Specifying a 2D Barcode Scanner Window on a Kiosk
+
+URL: https://xinyuehongtech.com/news/kiosk-barcode-scanner-window-guide/
+
+In one line: The scan window is a lighting problem before it is an electronics problem: a 2D imager only reads reliably when the glass in front of it does not reflect the ceiling lights into the sensor, which is why the angle of the window, the anti-reflective coating and the depth behind it belong in the panel drawing rather than in a parts list.
+
+## Why a 2D imager, not a laser
+
+A laser scanner reads a printed barcode by the contrast between bars, which is why it fails on a phone screen: the screen emits light rather than reflecting it, and the laser sees a wash. A 2D imager takes a picture of the code, so it reads a printed label, a QR code on a phone, a PDF417 on a boarding pass and a data matrix on a component label with the same sensor.
+
+For a kiosk that means one module covers paper and screen, which is why the choice is rarely between two scanners any more; it is between one imager and none.
+
+## The angle is a lighting decision
+
+Mount a scan window flush and vertical, and an overhead downlight reflects straight back into the sensor at the exact moment a customer holds up a phone. The image is not dark, it is blown out — and the customer tries again, and again, while the queue builds.
+
+Two fixes exist and they are usually combined. Tilt the window so the reflection leaves the field of view instead of entering it, and coat the glass so less light reflects at all. A tilt of roughly fifteen to twenty degrees from the vertical is the common starting point; the exact figure follows the ceiling height and the fitting, which is why it is worth a mock-up on site rather than a guess on a drawing.
+
+## Glass, coating and the flush face
+
+The window is glass in a public place, so it has to survive being touched, cleaned and occasionally hit. Three decisions belong in the panel drawing:
+
+- Anti-reflective coating on both faces, not one, so the reflection from the outside surface is reduced as well.
+
+- Thickness and mounting — a bonded or gasketed window that stays flat under the finger, rather than a thin sheet that flexes and changes the optical path.
+
+- Flush or recessed — flush is easier to clean and harder to damage; recessed protects the glass but collects dust in the lip.
+
+A window that is sealed to the cabinet also keeps the ingress rating intact. An open aperture beside the scan glass is the usual reason a terminal rated for outdoor use fails in service.
+
+## Working distance and the scan cone
+
+An imager has a range in which it reads comfortably, and the window placement has to keep the customer's natural hand position inside it. Present the item too close and the image is out of focus at the edges; too far and a small QR code no longer fills enough of the sensor.
+
+Typical values for a kiosk-mounted 2D imager. They describe the class of module, not a committed specification for a particular build.
+
+ |  | Parameter | Typical | Why it matters
+
+ | Working distance | 5–30 cm | Sets how far the window can sit behind the panel face
+
+ | Sensor | 640 × 480 or better | Small QR codes at 30 cm need the resolution
+
+ | Lighting | Aiming beam plus white illumination | A visible aim point tells the customer where to hold the code
+
+ | Window tilt | 15–20° from vertical | Moves the ceiling reflection out of the sensor's view
+
+ | Glass | AR-coated both faces, 3–4 mm | Reduces reflected light and resists cleaning scratches
+
+ | Interfaces | USB HID or virtual COM, RS-232 | USB HID needs no driver; COM is used where the app expects a port
+
+## Test protocol before the panel is cut
+
+- Read a phone at the natural hand position — brightest screen setting, in the real lighting, at the distance a customer actually uses.
+
+- Read a curled or damaged paper label — the code the store actually has, not a fresh printed sample.
+
+- Repeat under the worst light — the fitting above the lane, at the time of day the sun comes through the window.
+
+- Check the aiming beam is visible — in daylight, a dim red dot is invisible and the customer guesses.
+
+- Confirm the app receives the code once — a scanner set to keyboard output can send the same code twice, which creates a duplicate line item.
+
+## Scanner questions
+
+Will one imager read both paper labels and a phone screen?
+A 2D imager reads printed 1D labels, QR codes, PDF417 and data matrix with the same sensor, including codes displayed on a phone. A laser scanner cannot read a phone screen reliably, which is why an imager is now the default for a public terminal.
+
+Why does the same code fail for some customers and not others?
+The usual causes are screen brightness turned low, a screen protector with a matte finish, and the code filling too little of the frame at the distance the customer holds the phone. A tilted, AR-coated window removes most of the first two; a visible aim point fixes the third.
+
+Can the scanner sit behind the main touchscreen glass?
+It can, and some integrated terminals do it, but the display glass is usually too reflective and the angle is fixed by the enclosure. A dedicated window in the faceplate gives control over tilt and coating, which is what makes the read reliable.
+
+Does the window affect the ingress rating?
+Yes, if it is an open aperture. A window bonded or gasketed into the faceplate keeps the seal; a slot cut for the beam is a path for dust and liquid. The drawing should show the window and the seal together, not the window alone.
+
+What interface should the scanner present to our software?
+USB HID is the simplest because it needs no driver and arrives as keyboard input, which suits web applications. A virtual COM port or RS-232 is used where the application expects a serial device or needs to control the scanner. Confirm the format on a test build before the panel is cut.
+
+## Standards and sources
+
+Symbol specifications for the codes referred to above.
+
+- GS1 barcode standards ↗
+
+## Keep reading
+
+- The 80 mm printer: paper, cutter and jams ↗
+
+- The eight module families a kiosk can carry ↗
+
+- Self-checkout: the lane decides the build ↗
+
+- Information kiosk configuration scope ↗
