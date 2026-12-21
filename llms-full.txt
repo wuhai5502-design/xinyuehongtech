@@ -8058,3 +8058,166 @@ sales@xinyuehongtech.com
 the procurement guide
  lists the points to put in writing.
 
+---
+
+# Choosing a Ticketing Kiosk: Queue Dispenser, Vending or Print-on-Demand
+
+URL: https://xinyuehongtech.com/news/ticketing-kiosk-buying-guide/
+
+Short answer: A ticketing kiosk is really three different machines wearing one name — a queue-number dispenser, a ticket-vending terminal, and an event or transport ticket printer — and they differ in the printer, the stock and where the ticket goes after it prints. Decide which of the three the venue actually needs before the cabinet is drawn, because the printer alone changes the enclosure.
+
+## The three jobs that all get called a ticketing kiosk
+
+Buyers often write “ticketing kiosk” in an RFQ and mean one of three different things, which is why the first quote back is usually wrong:
+
+- Queue dispenser. The customer taps a service, and the machine prints a numbered slip from an 80 mm thermal printer. The ticket is disposable and the machine lives in a lobby.
+
+- Ticket vending. The customer selects and pays for a ticket — transport, parking, attraction — and the machine prints a coded ticket that a reader at a gate will later check.
+
+- Event or transport print-on-demand. The customer collects a pre-paid ticket on a stock that already carries artwork, anti-counterfeit marks or a magnetic stripe.
+
+The queue dispenser is the cheapest and the easiest to get wrong, because everyone assumes the other two are harder. A dispenser that jams at 8:55 a.m. stops a whole queue, not one sale.
+
+## The printer is the machine
+
+Three printer questions decide the enclosure, and they are the same three in every ticketing build:
+
+- 80 mm or A4. A queue slip and a transport ticket use an 80 mm thermal printer. A medical or government report, or a parking notice with terms, needs A4. The two mechanisms are not interchangeable.
+
+- Blank or pre-printed stock. Blank thermal rolls are cheap and safe; pre-printed stock with artwork or a magstripe costs more and changes the cutter and the paper path. The stock is approved before the printer, not after.
+
+- Cutter and tear bar. A partial cut with a tear bar is quiet and fine for queue slips. A full cut and a consistent length matter where the ticket is a fare or a proof of payment.
+
+For the full printer decision, the 80 mm thermal printer guide covers paper, cutter and jam prevention in detail.
+
+## Portable, wall or floor: the queue decides
+
+The form factor follows where the queue forms, not what looks best in a brochure:
+
+- Portable ticketing kiosk on casters, used where the queue moves — an event entrance, a temporary desk, a service hall that reconfigures weekly. It needs a cable reel, a low centre of gravity and a locking caster.
+
+- Wall-mounted dispenser where floor space is scarce and the queue is short, with the ticket outlet at the right height for a standing adult.
+
+- Floor-standing terminal where the venue runs both a dispenser and a ticket vending or print-on-demand flow at one point.
+
+A queue that forms fast and moves fast wants a dispenser, not a payment flow. Adding card payment to a queue dispenser doubles the cabinet work for a feature the queue does not use.
+
+## What the software has to do before the hardware is fixed
+
+A ticketing kiosk is the front end of a queue or ticketing system, not the system itself. Four integration points belong in the specification:
+
+- Ticket numbering and the display — the machine prints a number and the call system shows it; both read the same counter.
+
+- Gate or reader handshake — a vending ticket must be readable by the gate at the door, so the code format and the reader vendor are agreed before the printer is chosen.
+
+- Payment for vending — the terminal stays with the acquirer on a bracket; the kiosk provides the cut-out, power and cable.
+
+- Offline fallback — what the machine does when the network drops, which is a software decision the operator has to make in writing.
+
+## Ticketing questions
+
+Is a queue dispenser the same as a ticket vending machine?
+A queue dispenser prints a numbered slip and takes no payment; a ticket vending machine takes payment and prints a ticket a gate or inspector will check. The dispenser is a thermal printer with a touchscreen; the vending machine adds a payment bracket, a secure code and a gate handshake, which is a different enclosure and a different project.
+
+Can the same cabinet do dispensing and vending?
+Yes, and venues often combine them at one point, but the cabinet then carries a payment bracket and a coded-ticket printer as well as the queue printer, so it is deeper and heavier. Decide whether the queue actually pays at the machine before adding the payment hardware.
+
+Which paper stock should a venue use?
+Blank 80 mm thermal for queue slips, and pre-printed or coded stock only where the ticket is a fare, a gate credential or a branded voucher. Pre-printed stock has to be approved with the printer, because thickness and artwork change the cutter and the paper path.
+
+Does a portable kiosk need a battery?
+Usually not. A portable ticketing kiosk runs from a standard outlet through a cable reel sized for the distance to the nearest socket. Where no socket exists the siting plan adds one; carrying a battery adds weight, charging logistics and a fire-safety review for little benefit.
+
+How many tickets per hour will one machine handle?
+A queue dispenser takes five to ten seconds per transaction, so one unit handles hundreds of queue numbers an hour. A vending or print-on-demand flow is slower because of payment and printing, and should be sized from the peak queue, not the daily average.
+
+## Where this leads
+
+- Ticketing kiosk configuration scope ↗
+
+- Ticketing and entertainment kiosks by workflow ↗
+
+- The 80 mm printer: paper, cutter and jams ↗
+
+- The eight module families a kiosk can carry ↗
+
+---
+
+# Specifying a Wall-Mounted Kiosk: Height, Wall and Cabling
+
+URL: https://xinyuehongtech.com/news/wall-mounted-kiosk-guide/
+
+In one line: A wall-mounted kiosk is decided by the wall before the screen: what the wall is made of, where the services enter behind it, and the mounting height the user can actually reach. Get those three right and the terminal disappears into the wall; get the height wrong and it becomes a decoration nobody uses.
+
+## The wall decides more than the screen
+
+Every wall-mounted terminal has to carry its own weight through fixings into the wall, and the wall is the unknown the spec usually ignores. Masonry, stud partition and plasterboard all work, but they need different fixings and different reinforcement, and a stud wall rarely has a stud exactly where the design wants the terminal.
+
+The fix is decided at site survey, not at drawing. Where a stud wall cannot take the load, a plywood or metal backing plate goes behind the finish, and the bracket bolts into that. A unit that is simply screwed into plasterboard works on paper and fails on site.
+
+## Height is reach, and reach is accessibility
+
+The mounting height is not a design choice, it is an accessibility number. The ADA reach range runs from 15 to 48 inches above the finished floor, which covers the reachable screen for most standing and seated users. Inside that band, the right height follows the tallest user, the primary task and whether the terminal is shared with a wheelchair user.
+
+- Standing, shared use — centre the touch target around 42 to 48 inches.
+
+- Seated or wheelchair reach — keep the primary controls in the 15 to 30 inch band.
+
+- Approach space — a wheelchair user needs about 30 by 48 inches of clear floor in front, which is the constraint most lobby plans miss.
+
+For the numbers and what ADA, IP and IK ratings mean in full, see the ADA height, IP65 and IK ratings guide.
+
+## Where the cable goes
+
+A wall-mounted kiosk looks clean because the cable is invisible, and the cable is invisible because the power and the network enter through the wall behind the bracket. That means the services have to be in the wall before the terminal is hung — a conduit, a back box or at least a cable route through the partition.
+
+Surface trunking exists but it changes the profile on the wall and, on a public lobby wall, it invites tampering. Where surface cabling is unavoidable, the terminal and the trunking should be specified together so the depth of the enclosure covers the route rather than hanging proud of it.
+
+## Slim or service-first: the depth trade-off
+
+A wall-mounted terminal that is shallow looks better and hides the hardware, but shallow means the computing unit and the printer have to go somewhere. Two builds solve it differently:
+
+- Slim face, remote box. The display and touch sit in a thin faceplate and the computer or printer sits in a separate box in the wall or a nearby cabinet. Clean front, more site work.
+
+- Deeper enclosure. The faceplate holds the computer and, where needed, an 80 mm printer behind the screen, with a service door on the front or side. Simpler install, a thicker profile.
+
+The same question appears on the floor-standing versus wall-mounted comparison, which is worth reading before the form factor is fixed.
+
+## What to settle before the bracket is ordered
+
+- Wall construction and load — masonry, stud or partition, and whether the terminal needs a backing plate.
+
+- Mounting height — the primary task, the tallest user and the accessibility band in the destination market.
+
+- Service entry — where power and network enter behind the bracket, and whether trunking is needed.
+
+- Screen orientation — portrait or landscape, which changes the bracket and the cut-out.
+
+- Service access — how the computer, printer or cabling is reached without taking the unit off the wall.
+
+## Wall-mount questions
+
+Can a wall-mounted kiosk go on a plasterboard or stud wall?
+Yes, with the right fixing: a backing plate or stud anchors for anything heavier than a small display. The bracket is sized for the loaded terminal, and a plasterboard-only fixing is not. The wall construction should be confirmed at site survey before the bracket is ordered.
+
+How high should a wall-mounted kiosk be mounted?
+Inside the ADA reach range of 15 to 48 inches above the finished floor, centred around 42 to 48 inches for standing use. The exact height follows the primary task, the tallest expected user and whether a wheelchair user shares the terminal, with clear approach space in front.
+
+Where does the power and network cable go?
+Through the wall behind the bracket, into a back box or conduit placed during construction. The terminal covers the entry, which is why the services have to be in the wall before the unit is hung. Surface trunking works but changes the profile and invites tampering on a public wall.
+
+Does a wall mount limit the screen size or the printer?
+A wall mount suits smaller screens and shallow builds; a large screen or an 80 mm printer forces a deeper enclosure or a separate remote box for the computer. The choice is between a slim face with remote hardware and a deeper self-contained unit, not simply between sizes.
+
+Is a wall-mounted kiosk harder to service than a floor-standing one?
+Not necessarily, if the service access is designed in. A front service door, a removable faceplate or a remote computer box each solve it differently. The requirement is that the printer paper and the computer can be reached without taking the unit off the wall.
+
+## More on this
+
+- Wall-mounted kiosk configuration scope ↗
+
+- Wall-mount touch panel ↗
+
+- Floor-standing versus wall-mounted ↗
+
+- ADA reach range, IP65 and IK ratings ↗

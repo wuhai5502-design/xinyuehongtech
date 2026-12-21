@@ -86,6 +86,8 @@
 
 ## Guides and articles
 
+- [Specifying a Wall-Mounted Kiosk: Height, Wall and Cabling](https://xinyuehongtech.com/news/wall-mounted-kiosk-guide/): Wall construction, mounting height, rear cable entry and the depth trade-off that decide a wall-mounted kiosk.
+- [Choosing a Ticketing Kiosk: Queue Dispenser, Vending or Print-on-Demand](https://xinyuehongtech.com/news/ticketing-kiosk-buying-guide/): Queue dispenser, ticket vending or print-on-demand: the printer, paper stock, form factor and software handshake that decide a ticketing kiosk.
 - [Specifying a 2D Barcode Scanner Window on a Kiosk](https://xinyuehongtech.com/news/kiosk-barcode-scanner-window-guide/): Scan window angle, anti-reflective glass, working distance and light: what decides whether a 2D imager reads a phone QR code first time on a self-service kiosk.
 - [Choosing a Self-Checkout Kiosk for a Retail Floor](https://xinyuehongtech.com/news/retail-self-checkout-kiosk-guide/): Lane layout, scanner position, bagging scale, payment bracket and attendant override: what a retail self-checkout terminal has to decide before the counter is built.
 - [The EU Accessibility Act and What It Requires of a Self-Service Terminal](https://xinyuehongtech.com/news/eu-accessibility-act-kiosk-requirements/): The European Accessibility Act covers self-service terminals from 28 June 2025: more than one input mode, non-visual output, adjustable contrast and hearing-aid coupling; the manufacturer signs the declaration.
