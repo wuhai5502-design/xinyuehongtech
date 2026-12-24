@@ -72,16 +72,102 @@
     while (el && el !== document.body && el.tagName !== "A") el = el.parentElement;
     if (!el || el.tagName !== "A") return;
     var href = el.getAttribute("href") || "";
+    var source = el.getAttribute("data-quote-source");
+    if (source) track("quote_click", { quote_source: source });
     if (/^tel:/i.test(href)) track("click_to_call", { link_url: href });
     else if (/^mailto:/i.test(href)) track("email_click", { link_url: href });
     else if (/(?:wa\.me|api\.whatsapp\.com)/i.test(href)) track("whatsapp_click", { link_url: href });
   }, true);
-  var form = document.getElementById("inquiryForm");
-  if (form) {
-    form.addEventListener("submit", function () {
-      track("generate_lead", { form_id: "inquiryForm" });
-    });
+  var form = document.querySelector("form[data-inquiry]");
+  if (!form) return;
+
+  var button = form.querySelector('button[type="submit"]');
+  var sent = document.getElementById("formSent");
+  var error = document.getElementById("formError");
+  var pendingKey = "xyh.nativeInquiryAt";
+  var busy = false;
+  var useNative = !window.fetch || !window.FormData || !window.FormData.prototype.forEach;
+
+  function record(name, method) {
+    track(name, { form_id: form.id, submission_method: method });
   }
+
+  function confirmReceipt(method) {
+    form.hidden = true;
+    form.style.display = "none";
+    sent.style.display = "block";
+    record("generate_lead", method);
+    sent.focus();
+  }
+
+  // The standard form redirects back with sent=1. Consume a fresh, same-tab
+  // submission marker once so a bookmarked URL or a reload cannot count a lead.
+  var pendingAt = 0;
+  try {
+    pendingAt = Number(sessionStorage.getItem(pendingKey));
+    sessionStorage.removeItem(pendingKey);
+  } catch (e) { /* Storage is optional. Never store inquiry fields. */ }
+  var age = Date.now() - pendingAt;
+  if (age >= 0 && age < 15 * 60 * 1000 && /[?&]sent=1(&|$)/.test(location.search)) {
+    confirmReceipt("native");
+    return;
+  }
+
+  function showError(message, offerNative) {
+    record("inquiry_error", "json");
+    busy = false;
+    button.disabled = false;
+    useNative = offerNative;
+    button.textContent = offerNative ? "Resend via standard form" : "Send inquiry";
+    error.querySelector("span").textContent = message;
+    error.hidden = false;
+  }
+
+  form.addEventListener("submit", function (event) {
+    if (busy || form.hidden) {
+      event.preventDefault();
+      return;
+    }
+    busy = true;
+    error.hidden = true;
+    record("inquiry_attempt", useNative ? "native" : "json");
+    if (useNative) {
+      try { sessionStorage.setItem(pendingKey, String(Date.now())); } catch (e) {}
+      return;
+    }
+
+    event.preventDefault();
+    button.disabled = true;
+    button.textContent = "Sending...";
+    var data = {};
+    new FormData(form).forEach(function (value, key) { data[key] = value; });
+    var controller = window.AbortController ? new AbortController() : null;
+    var timer = controller && setTimeout(function () { controller.abort(); }, 30000);
+    fetch(form.action, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(data),
+      signal: controller ? controller.signal : undefined
+    }).then(function (response) {
+      if (!response.ok) return null;
+      return response.json();
+    }).then(function (result) {
+      clearTimeout(timer);
+      if (result && (result.success === true || result.success === "true")) {
+        confirmReceipt("json");
+      } else {
+        showError("Your inquiry was not accepted. Please check your details and try again.", false);
+      }
+    }, function () {
+      clearTimeout(timer);
+      // A lost response can follow a successful POST. Never replay it automatically.
+      showError("We could not confirm delivery. You can resend using the standard form below.", true);
+    });
+  });
+
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted && useNative) busy = false;
+  });
 })();
 
 /* datasheet downloads */

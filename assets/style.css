@@ -450,3 +450,32 @@ picture{display:contents}
 [dir="rtl"] .article-byline, [dir="rtl"] .breadcrumb { text-align: right; }
 [dir="rtl"] .check-list, [dir="rtl"] .link-list { padding-left: 0; padding-right: 20px; }
 [dir="rtl"] .rich-text dl dt { text-align: right; }
+
+/* Keep model names and prices readable together on narrow screens. */
+.table-scroll .model-table th{white-space:normal;width:auto}
+.model-region{margin:18px 0}
+.model-table th:first-child{width:30%}
+.model-table th:nth-child(2){width:23%}
+.model-table a,.model-link{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.model-table a:hover,.model-link:hover{color:var(--deep)}
+.article-page .quote-prompt h2{margin-top:0}
+.quote-prompt p{margin:0 0 16px}
+.page-intro .hospital-terms{margin-top:14px}
+.hospital-quote{margin-top:22px;border-radius:6px}
+#request-quote,#formSent{scroll-margin-top:100px}
+.inquiry-options{display:flex;flex-wrap:wrap;gap:8px 20px;margin:10px 0 16px;font-size:15px;overflow-wrap:anywhere}
+#formError{color:#942b1d;font-size:15px}
+#formError a{text-decoration:underline}
+@media(max-width:650px){
+  .model-region{box-shadow:none}
+  .table-scroll>table.model-table,.model-table tbody{display:block;width:100%;min-width:0}
+  .model-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .model-table tr{display:grid;grid-template-columns:1fr;gap:6px;padding:14px}
+  .model-table tr+tr{border-top:1px solid var(--line)}
+  .model-table tbody th:first-child,.model-table tbody td{width:auto;border:0;background:none;padding:0}
+  .model-table td:nth-child(2){font-weight:700;color:var(--ink)}
+  .price-table td:nth-child(2)::before{content:"US$"}
+  .price-table td:last-child::before{content:"Typical build";font-weight:700;display:block;font-size:12px;color:var(--muted)}
+  .article-page .quote-prompt{padding:18px}
+  .quote-prompt .cta-btn,.hospital-quote{margin-right:0;text-align:center}
+}
