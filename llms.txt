@@ -86,6 +86,8 @@
 
 ## Guides and articles
 
+- [Airport Check-in Kiosk Hardware: A Procurement Guide](https://xinyuehongtech.com/news/airport-check-in-kiosk-hardware-guide/): What airport check-in kiosk hardware has to specify: passport and ePassport readers, boarding pass and bag tag printing, DCS integration and the enclosure.
+- [How Much Does a Restaurant Self-Ordering Kiosk Cost?](https://xinyuehongtech.com/news/restaurant-self-ordering-kiosk-cost/): What a restaurant self-ordering kiosk costs by configuration: countertop from US$380, floor-standing to US$2,600, plus tooling, certification and the terminal.
 - [Specifying a Wall-Mounted Kiosk: Height, Wall and Cabling](https://xinyuehongtech.com/news/wall-mounted-kiosk-guide/): Wall construction, mounting height, rear cable entry and the depth trade-off that decide a wall-mounted kiosk.
 - [Choosing a Ticketing Kiosk: Queue Dispenser, Vending or Print-on-Demand](https://xinyuehongtech.com/news/ticketing-kiosk-buying-guide/): Queue dispenser, ticket vending or print-on-demand: the printer, paper stock, form factor and software handshake that decide a ticketing kiosk.
 - [Specifying a 2D Barcode Scanner Window on a Kiosk](https://xinyuehongtech.com/news/kiosk-barcode-scanner-window-guide/): Scan window angle, anti-reflective glass, working distance and light: what decides whether a 2D imager reads a phone QR code first time on a self-service kiosk.
