@@ -296,7 +296,7 @@ h1,h2,h3{font-weight:750}
 .spec-table th{width:32%;font-weight:700;color:var(--ink);background:var(--wash)}
 /* Four-column configuration tables: give each column a readable share instead of squeezing the last one */
 .spec-table--4col{table-layout:fixed}
-.spec-table--4col th,.spec-table--4col td{width:auto}
+.spec-table--4col th,.spec-table--4col td{width:auto;white-space:normal;overflow-wrap:anywhere}
 .spec-table--4col thead th:nth-child(1){width:22%}
 .spec-table--4col thead th:nth-child(2){width:18%}
 .spec-table--4col thead th:nth-child(3){width:30%}
@@ -419,6 +419,8 @@ picture{display:contents}
 /* wide tables keep their column widths instead of collapsing into one-character columns */
 .table-scroll>table{min-width:640px}
 .table-scroll th{white-space:nowrap}
+.table-scroll .spec-table--4col th,
+.table-scroll .spec-table--4col td{white-space:normal;overflow-wrap:anywhere}
 
 /* long product pages: keep the photo at the top of the column and sticky while reading */
 @media(min-width:941px){
