@@ -8241,13 +8241,13 @@ How Much Does a Restaurant Self-Ordering Kiosk Cost?
 
 By Mark, Project Engineer · Published December 29, 2026
 
-Short answer: A restaurant self-ordering kiosk costs about US$380–700 for a basic 15.6-inch countertop build, FOB Shenzhen. The total price of a 15.6-inch countertop kiosk with a card reader and a receipt printer is about US$700–1,100. A 27–32-inch floor-standing kiosk with card readers, scanner and receipt printer is US$1,300–2,600. Tooling, certification testing and the payment terminal itself are normally separate lines.
+Short answer: A restaurant self-ordering kiosk costs about US$380–700 for a basic 15.6-inch countertop build, FOB Shenzhen. The total price of a 15.6-inch countertop kiosk with a card reader and a receipt printer is about US$700–1,100. A 27–32-inch floor-standing kiosk with card readers, scanner and receipt printer is US$1,300–2,600. Tooling, certification testing and the payment terminal itself are normally quoted separately.
 
 ## What the countertop build costs
 
 The entry price is a 15.6-inch countertop kiosk with a touchscreen, a computer and an enclosure. That is the US$380–700 band. It does not include a printer or a card reader.
 
-The total price of a 15.6-inch countertop kiosk with a card reader and a receipt printer is US$700–1,100. The card reader in this band is the kiosk’s own reader module; it is not the certified payment terminal. Where the acquirer requires a specific certified payment terminal, that device is usually bought separately and mounted on the kiosk, and the kiosk supplies the mounting, power and cable route. The printer choice alone changes the cabinet more than most buyers expect; see the 80 mm thermal printer guide for paper, cutter and jam prevention.
+The total price of a 15.6-inch countertop kiosk with a card reader and a receipt printer is US$700–1,100. The card reader in this price range is the kiosk’s own reader module; it is not the certified payment terminal. Where the acquirer requires a specific certified payment terminal, that device is usually bought separately and mounted on the kiosk, and the kiosk supplies the mounting, power and cable route. The printer choice alone changes the cabinet more than most buyers expect; see the 80 mm thermal printer guide for paper, cutter and jam prevention.
 
 ## What the floor-standing build costs
 
