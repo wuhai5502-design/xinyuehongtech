@@ -294,6 +294,14 @@ h1,h2,h3{font-weight:750}
 .spec-table caption{caption-side:top;text-align:left;font-size:13px;color:var(--muted);padding:0 0 10px}
 .spec-table th,.spec-table td{border:1px solid var(--line);padding:13px 15px;vertical-align:top;text-align:left}
 .spec-table th{width:32%;font-weight:700;color:var(--ink);background:var(--wash)}
+/* Four-column configuration tables: give each column a readable share instead of squeezing the last one */
+.spec-table--4col{table-layout:fixed}
+.spec-table--4col th,.spec-table--4col td{width:auto}
+.spec-table--4col thead th:nth-child(1){width:22%}
+.spec-table--4col thead th:nth-child(2){width:18%}
+.spec-table--4col thead th:nth-child(3){width:30%}
+.spec-table--4col thead th:nth-child(4){width:30%}
+@media(max-width:650px){.spec-table--4col{min-width:600px}}
 .spec-table td{color:#46536e;line-height:1.65}
 @media(max-width:650px){.spec-table{font-size:14px}.spec-table th{width:40%;padding:10px 12px}.spec-table td{padding:10px 12px}}
 /* WhatsApp float button (pill, pulsing) */

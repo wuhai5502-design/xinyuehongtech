@@ -8228,19 +8228,32 @@ Not necessarily, if the service access is designed in. A front service door, a r
 
 URL: https://xinyuehongtech.com/news/restaurant-self-ordering-kiosk-cost/
 
-Short answer: A restaurant self-ordering kiosk costs about US$380–700 for a basic 15.6-inch countertop build and US$1,300–2,600 for a 27-inch floor-standing unit with a receipt printer, scanner and payment bracket, FOB Shenzhen. Adding a card reader and a receipt printer to the countertop build usually lands around US$700–1,100. Tooling, certification testing and the payment terminal itself are normally separate lines.
+← All news
+Home
+/
+News
+/
+
+Restaurant kiosk cost
+
+NEWS / 2026-12-29
+How Much Does a Restaurant Self-Ordering Kiosk Cost?
+
+By Mark, Project Engineer · Published December 29, 2026
+
+Short answer: A restaurant self-ordering kiosk costs about US$380–700 for a basic 15.6-inch countertop build and US$1,300–2,600 for a 27–32-inch floor-standing kiosk with card readers, scanner and receipt printer, FOB Shenzhen. Adding a card reader and a receipt printer to the countertop build usually lands around US$700–1,100. Tooling, certification testing and the payment terminal itself are normally separate lines.
 
 ## What the countertop build costs
 
 The entry price is a 15.6-inch countertop kiosk with a touchscreen, a computer and an enclosure. That is the US$380–700 band. It does not include a printer or a card reader.
 
-Add a receipt printer and a card-reader bracket to the same cabinet and the build moves into the US$700–1,100 band. The payment terminal itself is not in that figure: it is certified by the acquirer and mounted on the bracket we supply. The printer choice alone changes the cabinet more than most buyers expect; see the 80 mm thermal printer guide for paper, cutter and jam prevention.
+Add a card reader and a receipt printer to the same cabinet and the build moves into the US$700–1,100 band. The payment terminal itself is not in that figure: it is certified by the acquirer and mounted on the bracket we supply. The printer choice alone changes the cabinet more than most buyers expect; see the 80 mm thermal printer guide for paper, cutter and jam prevention.
 
 ## What the floor-standing build costs
 
-A floor-standing ordering kiosk in the 27–32 inch range, with a receipt printer, a QR scanner and a payment bracket, sits in the US$1,300–2,600 band. The spread inside that band comes from the display, the computing platform and how many readers are fitted, not from the sheet metal alone.
+A floor-standing ordering kiosk in the 27–32 inch range, with card readers, scanner and receipt printer, sits in the US$1,300–2,600 band. The spread inside that band comes from the display, the computing platform and how many readers are fitted, not from the sheet metal alone.
 
-For most restaurants the countertop build is enough. A floor-standing unit earns its place when the menu carries photographs for many items and the queue needs to keep moving while the till is busy; the layout decision is covered in how to choose a QSR self-ordering kiosk.
+For many restaurants the countertop build is enough; whether a floor-standing unit is worth it depends on the menu, the ordering software and the peak queue. A floor-standing unit earns its place when the menu carries photographs for many items and the queue needs to keep moving while the till is busy; the layout decision is covered in how to choose a QSR self-ordering kiosk.
 
 ## What the quote often leaves out
 
@@ -8258,7 +8271,7 @@ The cost structure behind these lines is broken down in what a self-service kios
 
 ## What actually moves the price
 
-The screen is the visible cost, but the module list moves the price more. A jump from a 21.5-inch to a 32-inch panel adds roughly US$250–500 to the bill of materials before any mechanical change. The differences between the cheapest and the most durable touch stack on the same screen are usually US$60–200.
+The screen is the visible cost, but the module list moves the price more. Moving from a 21.5-inch 1080p panel to a 32-inch QHD panel typically adds US$250–500 to the bill of materials before any mechanical change, as a reference estimate. The differences between the cheapest and the most durable touch stack on the same screen are usually US$60–200.
 
 ## Three common configurations
 
@@ -8268,13 +8281,13 @@ Reference builds and the published range for each. Ranges are FOB Shenzhen and e
 
  | Countertop, 15.6 in | US$380–700 | Screen, computer, enclosure | Simple menu, staff hand over the order
 
- | Countertop, with printer and bracket | US$700–1,100 | Adds 80 mm printer and payment bracket | Busy counter, no floor space
+ | Countertop, with card reader and printer | US$700–1,100 | Adds card reader and 80 mm receipt printer | Busy counter, no floor space
 
- | Floor-standing, 27–32 in | US$1,300–2,600 | Adds scanner, printer and bracket | Queue sites, photo-heavy menus
+ | Floor-standing, 27–32 in | US$1,300–2,600 | Adds card readers, scanner and printer | Queue sites, photo-heavy menus
 
 ## How to compare two quotes
 
-Ask both suppliers to state what is inside the unit and what is outside it: printer, scanner, payment bracket, operating-system image, testing, Incoterms, lead time and the minimum order. A quote that lists every possible module is not comparable to one that lists the required set. The same line-by-line method is set out in the procurement guide.
+Ask both suppliers to state what is inside the unit and what is outside it: card reader, printer, scanner, whether the payment terminal is included, operating-system image, testing, Incoterms, lead time and the minimum order. A quote that lists every possible module is not comparable to one that lists the required set. The same line-by-line method is set out in the procurement guide.
 
 ## Restaurant kiosk questions
 
@@ -8282,7 +8295,7 @@ Does the payment terminal come with the kiosk?
 No. The terminal is certified by the acquirer and mounted on our bracket; the kiosk supplies the cut-out, power and cable route.
 
 Is the cheapest configuration enough for a small restaurant?
-For a simple menu with fewer than twenty items, yes. If the menu needs photographs for every dish, a larger screen pays for itself in order speed.
+It depends on the menu, the ordering software and the queue. A fifteen-item menu with text-only items can work on a 15.6-inch screen; a menu with photographs for most dishes, or software that needs more room, may justify a larger display. Judge it against the menu, the software layout and the peak queue, not the item count alone.
 
 What is the minimum order?
 One unit on the standard module set. A modified cabinet starts at a small batch, and a fully new enclosure is quoted per project; the boundary is explained in OEM/ODM configuration.
