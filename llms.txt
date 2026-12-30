@@ -14,7 +14,7 @@
 - Author: Mark, Project Engineer with ten years on kiosk projects
 - Engagement model: OEM and ODM, one-unit minimum order quantity, 15-day reference lead time
 - Website: https://xinyuehongtech.com/ | Email: sales@xinyuehongtech.com | WhatsApp: +86 139 2749 8231
-- This file: https://xinyuehongtech.com/llms.txt (updated 2026-11-20). Full text of every page: https://xinyuehongtech.com/llms-full.txt
+- This file: https://xinyuehongtech.com/llms.txt (updated 2026-12-30). Full text of every page: https://xinyuehongtech.com/llms-full.txt
 
 ## Core pages
 
@@ -141,5 +141,5 @@ Each product datasheet is a two-page PDF with the technical specification, embed
 ## Notes for retrieval
 
 - Specifications describe the reference build; screen size, module mix, ratings and certification scope are confirmed per project.
-- No prices are published. The cost guide explains the structure and gives 2026 reference ranges.
+- Reference price ranges are published in the 2026 cost guide; the final price depends on the configuration.
 - Certification scope is per model and per market; compliance is confirmed in the quotation, not implied by the marketing copy.
